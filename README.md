@@ -2,6 +2,11 @@
 
 Design, analysis and simulation of a 4-degree-of-freedom welding robot arm of type **R–P–R–R** (revolute – prismatic – revolute – revolute), covering the full pipeline from mechanical design, kinematics, dynamics, trajectory planning and controller design to simulation in ROS 2.
 
+<p align="center">
+  <img src="docs/images/robot_weld_cycle.gif" alt="RPRR robot running the welding cycle" width="480">
+</p>
+<p align="center"><em>The URDF model (SolidWorks meshes) following the welding cycle HOME → B → A → HOME. The orange line is the weld seam B → A.</em></p>
+
 ## Contents
 
 | Folder | Content | Tools |
@@ -86,5 +91,7 @@ python -m src.run_simulation  # quick Jacobian check at a sample configuration
 [MIT](LICENSE)
 
 ## Results
+
+![Robot model during welding](docs/images/robot_render.png)
 
 ![Workspace and manipulability](03_dong_hoc_quy_dao_python/data/ket_qua.png)
